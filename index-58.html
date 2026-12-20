@@ -365,6 +365,61 @@ document.body.addEventListener('input', POWERMODE);
 <div id="wrap">   <div id="content">
     <div id="main">
 		    	 
+      <div id="log-639" class="post_list">
+	  <a href="/b0/639.html"><h2 style="border-bottom: 1px dashed #e0e0e0;line-height: 1.5em;font-weight: bold;font-size: 20px;">转学办理流程</h2></a>      <div class="excerpt">
+	  	  <div class="textPost" data-url="/b0/639.html">根据广东省学籍管理实施细则有关规定，中小学生在【市内】转学时，书面转学流程为：转入学校盖章→转入学校主管教育局盖章。学籍系统转学流程为：转入学校核办→转入学校主管教育局核办→转出学校核办→转出学校主管教育局核办。普通高中学生从市外、省外转入本市的，书面转学流程为：转入学校盖章→转入学校主管教育局盖章→市教育局盖章。<br>
+特别提醒：中小学生在【市内】转学，除转入市直属学校需市教育局盖章外，转入其他学校均不需要市教育局盖章； 普通高中学生从市外、省外转入我市的，才需市教育局盖章。请各地、各学校正确指引学生家长办理市内转学业务，避免家长来回多次跑动。</div>	  
+	  </div>	
+	  <div class="meta">
+	  <p class="time">2021-02-28 通过手机 
+	  	  	  	  </p>
+      <p class="navPost"><i class="iconfont icon-view"></i> 浏览(5164) <a href="/b0/639.html#comments"><i class="iconfont icon-com"></i> 评论(0)</a> 
+	 
+	</p></div></div> 
+	 
+      <div id="log-638" class="post_list">
+	  <a href="/b7/638.html"><h2 style="border-bottom: 1px dashed #e0e0e0;line-height: 1.5em;font-weight: bold;font-size: 20px;">读取当前设备wifi密码（仅win10测试）</h2></a>      <div class="excerpt">
+	  	  <div class="textPost" data-url="/b7/638.html">复制代码，粘贴到记事本里<br>
+注！最好不要用第三方编辑器。。。。<br>
+win10默认的保存语言是utf-8，bat只支持ANSI，中文编码错误保存会乱码<br>
+
+<pre style="max-width:100%;overflow-x:auto;white-space: pre-wrap;white-space: -moz-pre-wrap;white-space: -pre-wrap;white-space: -o-pre-wrap;word-wrap: break-word;line-height: 1.8em;"><code class="javascript hljs" codemark="1">@echo off
+color <span class="hljs-number">2</span>f
+mode con: cols=<span class="hljs-number">40</span> lines=<span class="hljs-number">15</span>
+title WiFi密码查询
+echo 正在查询结果
+setlocal enabledelayedexpansion
+<span class="hljs-keyword">for</span> /f <span class="hljs-string">"tokens=2* delims=:"</span> %%i <span class="hljs-keyword">in</span> (<span class="hljs-string">'netsh wlan show profiles'</span>) <span class="hljs-keyword">do</span> (
+    set str=%%i
+    <span class="hljs-keyword">for</span> /f <span class="hljs-string">"tokens=3* delims= "</span> %%d <span class="hljs-keyword">in</span> (<span class="hljs-string">'netsh wlan show profiles key^=clear name^="!str:~1!"^| findstr "关键内容"'</span>) <span class="hljs-keyword">do</span> (
+        echo <span class="hljs-string">"!str:~1!"</span>密码为：【%%d】
+        echo <span class="hljs-string">"!str:~1!"</span>密码为：【%%d】&gt;&gt;WiFi.txt
+    )
+)
+echo 保存在脚本所在目录的WiFi.txt文件中
+echo 任意键退出查询
+pause&gt;nul</code></pre></div>	  
+	  </div>	
+	  <div class="meta">
+	  <p class="time">2021-01-24 通过网页 
+	  	  	  	  </p>
+      <p class="navPost"><i class="iconfont icon-view"></i> 浏览(4983) <a href="/b7/638.html#comments"><i class="iconfont icon-com"></i> 评论(0)</a> 
+	 
+	</p></div></div> 
+	 
+      <div id="log-637" class="post_list">
+	  <a href="/b7/637.html"><h2 style="border-bottom: 1px dashed #e0e0e0;line-height: 1.5em;font-weight: bold;font-size: 20px;">永别了，电脑弹窗广告！</h2></a>      <div class="excerpt">
+	  	  <div class="textPost" data-url="/b7/637.html">相信很多人都有这种情况，打开电脑，电脑上全部各种广告弹窗，或者在办公、追剧的时候，电脑突然就弹出了一条，是不是很烦人，今天教大家几招不用借助软件，手撕弹窗的方法。
+<h2>方法一：</h2>
+<p>第一种方法，可以对付部分突然的弹窗，开机的弹窗也可以对付。</p><p>1、在电脑弹出广告的时候，先不要关闭，按下组合键【Ctrl+Shift+Esc】进入【任务管理器】，如果组合键没反应的话，还可以按【Ctrl+Alt+Delete】，然后选择启动任务管理器。</div>	  
+	  </div>	
+	  <div class="meta">
+	  <p class="time">2021-01-18 通过网页 
+	  	  	  	  </p>
+      <p class="navPost"><i class="iconfont icon-view"></i> 浏览(4881) <a href="/b7/637.html#comments"><i class="iconfont icon-com"></i> 评论(0)</a> 
+	 
+	</p></div></div> 
+	 
       <div id="log-636" class="post_list">
 	  <a href="/b3/636.html"><h2 style="border-bottom: 1px dashed #e0e0e0;line-height: 1.5em;font-weight: bold;font-size: 20px;">2020~2021学年度六年级上册期末教学质量检测卷</h2></a>      <div class="excerpt">
 	  	  <div class="textPost" data-url="/b3/636.html"><div style="height: 412px;overflow: hidden;"><center><img src="/assets2/file/2021/01/2021011401.webp"   width="100%"    height="auto"></center></div></div>	  
@@ -372,7 +427,7 @@ document.body.addEventListener('input', POWERMODE);
 	  <div class="meta">
 	  <p class="time">2021-01-14 通过网页 
 	  	  	  	  </p>
-      <p class="navPost"><i class="iconfont icon-view"></i> 浏览(5167) <a href="/b3/636.html#comments"><i class="iconfont icon-com"></i> 评论(0)</a> 
+      <p class="navPost"><i class="iconfont icon-view"></i> 浏览(5181) <a href="/b3/636.html#comments"><i class="iconfont icon-com"></i> 评论(0)</a> 
 	 
 	</p></div></div> 
 	 
@@ -389,7 +444,7 @@ document.body.addEventListener('input', POWERMODE);
 	  <div class="meta">
 	  <p class="time">2021-01-07 通过网页 
 	  	  	  	  </p>
-      <p class="navPost"><i class="iconfont icon-view"></i> 浏览(4885) <a href="/b0/635.html#comments"><i class="iconfont icon-com"></i> 评论(0)</a> 
+      <p class="navPost"><i class="iconfont icon-view"></i> 浏览(4896) <a href="/b0/635.html#comments"><i class="iconfont icon-com"></i> 评论(0)</a> 
 	 
 	</p></div></div> 
 	 
@@ -408,7 +463,7 @@ document.body.addEventListener('input', POWERMODE);
 	  <div class="meta">
 	  <p class="time">2021-01-07 通过网页 
 	  	  	  	  </p>
-      <p class="navPost"><i class="iconfont icon-view"></i> 浏览(5223) <a href="/b0/634.html#comments"><i class="iconfont icon-com"></i> 评论(0)</a> 
+      <p class="navPost"><i class="iconfont icon-view"></i> 浏览(5239) <a href="/b0/634.html#comments"><i class="iconfont icon-com"></i> 评论(0)</a> 
 	 
 	</p></div></div> 
 	 
@@ -427,7 +482,7 @@ document.body.addEventListener('input', POWERMODE);
 	  <div class="meta">
 	  <p class="time">2021-01-07 通过网页 
 	  	  	  	  </p>
-      <p class="navPost"><i class="iconfont icon-view"></i> 浏览(5229) <a href="/b3/633.html#comments"><i class="iconfont icon-com"></i> 评论(0)</a> 
+      <p class="navPost"><i class="iconfont icon-view"></i> 浏览(5244) <a href="/b3/633.html#comments"><i class="iconfont icon-com"></i> 评论(0)</a> 
 	 
 	</p></div></div> 
 	 
@@ -438,7 +493,7 @@ document.body.addEventListener('input', POWERMODE);
 	  <div class="meta">
 	  <p class="time">2021-01-07 通过网页 
 	  	  	  	  </p>
-      <p class="navPost"><i class="iconfont icon-view"></i> 浏览(5067) <a href="/b3/632.html#comments"><i class="iconfont icon-com"></i> 评论(0)</a> 
+      <p class="navPost"><i class="iconfont icon-view"></i> 浏览(5083) <a href="/b3/632.html#comments"><i class="iconfont icon-com"></i> 评论(0)</a> 
 	 
 	</p></div></div> 
 	 
@@ -449,7 +504,7 @@ document.body.addEventListener('input', POWERMODE);
 	  <div class="meta">
 	  <p class="time">2021-01-04 通过网页 
 	  	  	  	  </p>
-      <p class="navPost"><i class="iconfont icon-view"></i> 浏览(5871) <a href="/b1/631.html#comments"><i class="iconfont icon-com"></i> 评论(0)</a> 
+      <p class="navPost"><i class="iconfont icon-view"></i> 浏览(5886) <a href="/b1/631.html#comments"><i class="iconfont icon-com"></i> 评论(0)</a> 
 	 
 	</p></div></div> 
 	 
@@ -460,57 +515,11 @@ document.body.addEventListener('input', POWERMODE);
 	  <div class="meta">
 	  <p class="time">2020-12-23 通过网页 
 	  	  	  	  </p>
-      <p class="navPost"><i class="iconfont icon-view"></i> 浏览(4901) <a href="/b6/630.html#comments"><i class="iconfont icon-com"></i> 评论(0)</a> 
-	 
-	</p></div></div> 
-	 
-      <div id="log-629" class="post_list">
-	  <a href="/b7/629.html"><h2 style="border-bottom: 1px dashed #e0e0e0;line-height: 1.5em;font-weight: bold;font-size: 20px;">让php强制使用https协议（http自动跳转到https）</h2></a>      <div class="excerpt">
-	  	  <div class="textPost" data-url="/b7/629.html">其实很简单，在你的程序引用的全局脚本加上
-<br>
-<pre style="max-width:100%;overflow-x:auto;white-space: pre-wrap;white-space: -moz-pre-wrap;white-space: -pre-wrap;white-space: -o-pre-wrap;word-wrap: break-word;line-height: 1.8em;"><code class="php hljs" codemark="1"><span class="hljs-keyword">if</span>(<span class="hljs-variable">$_SERVER</span>[<span class="hljs-string">"SERVER_PORT"</span>] !== <span class="hljs-string">'443'</span>) {
-  header(<span class="hljs-string">'location:https://'</span>.<span class="hljs-variable">$_SERVER</span>[<span class="hljs-string">'SERVER_NAME'</span>].<span class="hljs-variable">$_SERVER</span>[<span class="hljs-string">'REQUEST_URI'</span>]);
-  <span class="hljs-keyword">exit</span>;
-}</code></pre>
-应该是通用的<br>
-如果你没有引用的全局脚本，建议你写一个（更方便你的开发），本人建议有能力的用上框架，是不错的<br>
-有的人会问我怎么不使用$_SERVER["HTTPS"]变量，因为这个是局限性的，fastcgi等是无用的（例如nginx），而$_SERVER["SERVER_PORT"]是一定存在的，无论是apache还是nginx等等都可以使用</p></div>	  
-	  </div>	
-	  <div class="meta">
-	  <p class="time">2020-12-22 通过网页 
-	  	  	  	  </p>
-      <p class="navPost"><i class="iconfont icon-view"></i> 浏览(4868) <a href="/b7/629.html#comments"><i class="iconfont icon-com"></i> 评论(0)</a> 
-	 
-	</p></div></div> 
-	 
-      <div id="log-628" class="post_list">
-	  <a href="/b6/628.html"><h2 style="border-bottom: 1px dashed #e0e0e0;line-height: 1.5em;font-weight: bold;font-size: 20px;">雷州市“新时代教师职业行为准则及其违规处理办法”测试题（2020.12）</h2></a>      <div class="excerpt">
-	  	  <div class="textPost" data-url="/b6/628.html">【通知】各学校：雷州市“新时代教师职业行为准则及其违规处理办法”统一测试题（电子版）已发至各学校德育邮箱，请各学校于12月21日晚上前组织所有教师完成测试（答案周一晚上完成测试后提供），并做好教师测试成绩登记存档工作。【雷州市教育局德育股】</div>	  
-	  </div>	
-	  <div class="meta">
-	  <p class="time">2020-12-21 通过网页 
-	  	  	  	  </p>
-      <p class="navPost"><i class="iconfont icon-view"></i> 浏览(5072) <a href="/b6/628.html#comments"><i class="iconfont icon-com"></i> 评论(0)</a> 
-	 
-	</p></div></div> 
-	 
-      <div id="log-627" class="post_list">
-	  <a href="/b7/627.html"><h2 style="border-bottom: 1px dashed #e0e0e0;line-height: 1.5em;font-weight: bold;font-size: 20px;">PHP数据类型转换(字符转数字,数字转字符)</h2></a>      <div class="excerpt">
-	  	  <div class="textPost" data-url="/b7/627.html"><p>原文链接：<a href="http://blog.sina.com.cn/s/blog_7dc1ff4d0101deb7.html" style="">http://blog.sina.com.cn/s/blog_7dc1ff4d0101deb7.html</a></p><p>PHP的数据类型转换属于强制转换，允许转换的PHP数据类型有：</p><pre style="max-width:100%;overflow-x:auto;white-space: pre-wrap;white-space: -moz-pre-wrap;white-space: -pre-wrap;white-space: -o-pre-wrap;word-wrap: break-word;line-height: 1.8em;"><code class="javascript hljs" codemark="1">（int）、（integer）：转换成整形
-（float）、（double）、（real）：转换成浮点型
-（string）：转换成字符串
-（bool）、（boolean）：转换成布尔类型
-（array）：转换成数组
-（object）：转换成对象</code></pre></div>	  
-	  </div>	
-	  <div class="meta">
-	  <p class="time">2020-12-20 通过网页 
-	  	  	  	  </p>
-      <p class="navPost"><i class="iconfont icon-view"></i> 浏览(4989) <a href="/b7/627.html#comments"><i class="iconfont icon-com"></i> 评论(0)</a> 
+      <p class="navPost"><i class="iconfont icon-view"></i> 浏览(4914) <a href="/b6/630.html#comments"><i class="iconfont icon-com"></i> 评论(0)</a> 
 	 
 	</p></div></div> 
 	<div class="pagination">
-		<span class="info"> 共计：1165 条记录 每页:10条</span><a href='index-1.html'>首页</a><a href='index-57.html'>&lt;</a><a href='index-56.html'>56</a><a href='index-57.html'>57</a><span class="current">58</span><a href='index-59.html'>59</a><a href='index-60.html'>60</a><a href='index-59.html'>&gt;</a><a href='index-117.html'>尾页</a>	</div>
+		<span class="info"> 共计：1167 条记录 每页:10条</span><a href='index-1.html'>首页</a><a href='index-57.html'>&lt;</a><a href='index-56.html'>56</a><a href='index-57.html'>57</a><span class="current">58</span><a href='index-59.html'>59</a><a href='index-60.html'>60</a><a href='index-59.html'>&gt;</a><a href='index-117.html'>尾页</a>	</div>
     </div> 
 	<div id="sidebar"> 
      <div class="sidebar">
@@ -527,7 +536,7 @@ document.body.addEventListener('input', POWERMODE);
 <p style="text-align: center;font-size: 16px;font-weight: 600;color: mediumvioletred;margin: 10px 0 0;" title="老同学教师资格定期注册信息">人生仿若一场修行</p></a>
 </center>
 
-<center><a href="/b0/943.html" target="_blank"><img src="/images/logo.webp" alt="教导主任 | 林继" style="border: 0px;padding: 8px 0;" width="80%" title="教导主任 | 林继"></a></center>
+<center><a href="/b0/738.html" target="_blank"><img src="/images/logo.webp" alt="教导主任 | 林继" style="border: 0px;padding: 8px 0;" width="80%" title="教导主任 | 林继"></a></center>
 
 <li>
 <!-- 学时显示开始 -->
@@ -848,7 +857,7 @@ document.body.addEventListener('input', POWERMODE);
 	          </div>	  
 	       <div class="widget">
         <h3>最新评论</h3>     
-		           <ul class="comment"><li><a href="/b0/1029.html#Com-50">匿名网友 : 泰坡村与博格村挂不上关系</a></li><li><a href="/b6/1232.html#Com-49">徐建伟 : 老林老师好，老朋友过来拜</a> <i class="iconfont icon-reply"></i></li><li><a href="/b0/828.html#Com-48">徐建伟 : 今年是大年初六，我们已开</a> <i class="iconfont icon-reply"></i></li><li><a href="/b0/828.html#Com-47">徐建伟 : 哈哈，刚过完年就开始暑假</a> <i class="iconfont icon-reply"></i></li><li><a href="/b0/1032.html#Com-46">穿拖鞋的广东人 : 本人看过调风镇各村庄基本</a></li><li><a href="/b0/1032.html#Com-45">穿拖鞋的广东人 : 东平村委会东坡南村有误，</a></li><li><a href="/b0/828.html#Com-44">徐建伟 : 你们可放假了？？？</a> <i class="iconfont icon-reply"></i></li><li><a href="/b0/828.html#Com-43">林继 : 现在，我知是怎么回事了，</a></li><li><a href="/b0/828.html#Com-42">徐建伟 : 建议你调整下倒计时的尺寸</a> <i class="iconfont icon-reply"></i></li><li><a href="/b1/935.html#Com-38">徐建伟 : 你是一名很优秀的共产党员</a></li></ul>	 
+		           <ul class="comment"><li><a href="/b0/1028.html#Com-50">匿名网友 : 泰坡村与博格村挂不上关系</a></li><li><a href="/b6/1232.html#Com-49">徐建伟 : 老林老师好，老朋友过来拜</a> <i class="iconfont icon-reply"></i></li><li><a href="/b0/828.html#Com-48">徐建伟 : 今年是大年初六，我们已开</a> <i class="iconfont icon-reply"></i></li><li><a href="/b0/828.html#Com-47">徐建伟 : 哈哈，刚过完年就开始暑假</a> <i class="iconfont icon-reply"></i></li><li><a href="/b0/1031.html#Com-46">穿拖鞋的广东人 : 本人看过调风镇各村庄基本</a></li><li><a href="/b0/1031.html#Com-45">穿拖鞋的广东人 : 东平村委会东坡南村有误，</a></li><li><a href="/b0/828.html#Com-44">徐建伟 : 你们可放假了？？？</a> <i class="iconfont icon-reply"></i></li><li><a href="/b0/828.html#Com-43">林继 : 现在，我知是怎么回事了，</a></li><li><a href="/b0/828.html#Com-42">徐建伟 : 建议你调整下倒计时的尺寸</a> <i class="iconfont icon-reply"></i></li><li><a href="/b1/935.html#Com-38">徐建伟 : 你是一名很优秀的共产党员</a></li></ul>	 
               </div>	  
 	       <div class="widget">
         <h3>友情链接</h3>     
@@ -870,7 +879,6 @@ document.body.addEventListener('input', POWERMODE);
 <li><a href="https://i.mi.com/#/" target="_blank">小米云空间</a></li>
 <li><a href="https://layui.dev/" target="_blank">Layui 组件库</a></li>
 <li><a href="https://xptt.com" target="_blank">郑永博客</a></li>
-<li><a href="https://365.tf/" target="_blank">365博客</a></li>
 <li><a href="http://www.xulog.cn/" target="_blank">徐建伟</a></li></ul>
 		      </div>	  
 	 	  
