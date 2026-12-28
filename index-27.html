@@ -53,7 +53,7 @@
 <meta http-equiv="X-UA-Compatible" content="IE=edge, chrome=1">
 <!--默认使用极速内核：针对国内浏览器产商-->
 <meta name="renderer" content="webkit">
-<title>首页_第27页_&nbsp;|&nbsp;老林笔记</title>
+<title>首页_第27页_ | 老林笔记</title>
 <meta name="keywords" content="林继,小学,数学,语文,继续教育,公需课,专业课,选修课" />
 <meta name="description" content="本人是一位农村教师，2001年从韶关学院毕业，一直在本村教书。在教书的同时，一直在自学计算机技术，略有所成，在镇里经常帮助教办处理各类事务，给老师们代学各类学时培训。在广东范围内，需要代学的同行们可以找我。微信：15816122881" />
 <link href="/assets/qblog/style.css" rel="stylesheet" type="text/css" />
@@ -359,6 +359,93 @@ document.body.addEventListener('input', POWERMODE);
 <div id="wrap">   <div id="content">
     <div id="main">
 		    	 
+      <div id="log-984" class="post_list">
+	        <div class="excerpt">
+	  <div class="thumbnail"><a href="/b1/984.html"><img src="/assets/file/2024/11/s_081052_954840813.png" /></a></div>	  <div class="textPost" data-url="/b1/984.html">第 28 张证书：林继老师：您从事乡村教育工作满二十年，为我省乡村教育发展做出积极贡献，特颁此证。证书编号：系列号：0024761。（广东省教育厅 二0二三年八月） 
+<span style="display: true;text-align: center;margin-bottom: 0px;font-size: 18px;line-height: 1.8em;" title="2001-09-01">执教时长：</span><span id="txClock" style="display: true;text-align: center;margin-bottom: 0px;font-size: 18px;line-height: 1.8em;color: red;" title="2001-09-01"></span>
+    <script language="javascript">
+        // 判断是否为闰年的函数
+        function isLeapYear(year) {
+            return (year % 4 === 0 && year % 100!== 0) || year % 400 === 0;
+        }
+
+        // 计算两个日期之间时间差，并精确计算月份差的函数
+        function calculateTimeDifference(startDate, endDate) {
+            const diffInMilliseconds = endDate - startDate;
+
+            // 先计算完整的年份差
+            const years = Math.floor(diffInMilliseconds / (1000 * 60 * 60 * 24 * 365));
+            // 扣除已计算的年份对应的毫秒数，得到剩余毫秒数用于后续计算
+            let remainingMilliseconds = diffInMilliseconds % (1000 * 60 * 60 * 24 * 365);
+
+            // 计算月份差，通过逐月递减剩余毫秒数并统计月份
+            let months = 0;
+            const monthsInYear = [31, 28, 31, 30, 31, 30, 31, 31, 30, 31, 30, 31];
+
+            const startYear = startDate.getFullYear();
+            for (let i = 0; i < 12; i++) {
+                const daysInMonth = i === 1 && isLeapYear(startYear + years)? 29 : monthsInYear[i];
+                const millisecondsInMonth = 1000 * 60 * 60 * 24 * daysInMonth;
+                if (remainingMilliseconds >= millisecondsInMonth) {
+                    months++;
+                    remainingMilliseconds -= millisecondsInMonth;
+                } else {
+                    break;
+                }
+            }
+
+            // 计算天数差
+            const days = Math.floor(remainingMilliseconds / (1000 * 60 * 60 * 24));
+            remainingMilliseconds %= (1000 * 60 * 60 * 24);
+
+            // 计算小时差
+            const hours = Math.floor(remainingMilliseconds / (1000 * 60 * 60));
+            remainingMilliseconds %= (1000 * 60 * 60);
+
+            // 计算分钟差
+            const minutes = Math.floor(remainingMilliseconds / (1000 * 60));
+            remainingMilliseconds %= (1000 * 60);
+
+            // 计算秒数差
+            const seconds = Math.floor(remainingMilliseconds / 1000);
+
+            return {
+                years,
+                months,
+                days,
+                hours,
+                minutes,
+                seconds
+            };
+        }
+
+        function updateClock(elementId, startDateStr) {
+            const startDate = new Date(startDateStr);
+            startDate.setTime(startDate.getTime() + 8 * 60 * 60 * 1000); // 转换为北京时间
+
+            function updateTimeDisplay2() {
+                const endDate = new Date();
+                endDate.setTime(endDate.getTime() + 8 * 60 * 60 * 1000); // 转换为北京时间
+
+                const { years, months, days, hours, minutes, seconds } = calculateTimeDifference(startDate, endDate);
+
+                document.getElementById(elementId).innerHTML = `${years} 年 ${months} 月 ${days} 天 ${hours} 时 ${minutes} 分 ${seconds} 秒`;
+            }
+
+            // 每隔1秒更新一次时间差显示
+            setInterval(updateTimeDisplay2, 1000);
+        }
+
+        updateClock("txClock", "2001-09-01T00:00:00");
+    </script></div>	  
+	  </div>	
+	  <div class="meta">
+	  <p class="time">2024-11-05 通过网页 
+	  	  	  	  </p>
+      <p class="navPost"><i class="iconfont icon-view"></i> 浏览(3291) <a href="/b1/984.html#comments"><i class="iconfont icon-com"></i> 评论(0)</a> 
+	 
+	</p></div></div> 
+	 
       <div id="log-983" class="post_list">
 	  <a href="/b7/983.html"><h2 style="border-bottom: 1px dashed #e0e0e0;line-height: 1.5em;font-weight: bold;font-size: 20px;">禁用这18个系统服务，快速提升windows11系统性能！</h2></a>      <div class="excerpt">
 	  	  <div class="textPost" data-url="/b7/983.html"><p>在windows11中，有些服务所提供的功能并不是我们经常使用到的，我们可以通过禁用他们来提高系统的运行速度和性能。
@@ -369,7 +456,7 @@ document.body.addEventListener('input', POWERMODE);
 	  <div class="meta">
 	  <p class="time">2024-11-02 通过网页 
 	  	  	  	  </p>
-      <p class="navPost"><i class="iconfont icon-view"></i> 浏览(3229) <a href="/b7/983.html#comments"><i class="iconfont icon-com"></i> 评论(0)</a> 
+      <p class="navPost"><i class="iconfont icon-view"></i> 浏览(3238) <a href="/b7/983.html#comments"><i class="iconfont icon-com"></i> 评论(0)</a> 
 	 
 	</p></div></div> 
 	 
@@ -380,7 +467,7 @@ document.body.addEventListener('input', POWERMODE);
 	  <div class="meta">
 	  <p class="time">2024-10-31 通过网页 
 	  	  	  	  </p>
-      <p class="navPost"><i class="iconfont icon-view"></i> 浏览(2347) <a href="/b8/982.html#comments"><i class="iconfont icon-com"></i> 评论(0)</a> 
+      <p class="navPost"><i class="iconfont icon-view"></i> 浏览(2362) <a href="/b8/982.html#comments"><i class="iconfont icon-com"></i> 评论(0)</a> 
 	 
 	</p></div></div> 
 	 
@@ -391,7 +478,7 @@ document.body.addEventListener('input', POWERMODE);
 	  <div class="meta">
 	  <p class="time">2024-10-28 通过网页 
 	  	  	  	  </p>
-      <p class="navPost"><i class="iconfont icon-view"></i> 浏览(3060) <a href="/b6/981.html#comments"><i class="iconfont icon-com"></i> 评论(0)</a> 
+      <p class="navPost"><i class="iconfont icon-view"></i> 浏览(3071) <a href="/b6/981.html#comments"><i class="iconfont icon-com"></i> 评论(0)</a> 
 	 
 	</p></div></div> 
 	 
@@ -402,7 +489,7 @@ document.body.addEventListener('input', POWERMODE);
 	  <div class="meta">
 	  <p class="time">2024-10-24 通过手机 
 	  	  	  	  </p>
-      <p class="navPost"><i class="iconfont icon-view"></i> 浏览(2359) <a href="/b8/980.html#comments"><i class="iconfont icon-com"></i> 评论(0)</a> 
+      <p class="navPost"><i class="iconfont icon-view"></i> 浏览(2368) <a href="/b8/980.html#comments"><i class="iconfont icon-com"></i> 评论(0)</a> 
 	 
 	</p></div></div> 
 	 
@@ -421,7 +508,7 @@ document.body.addEventListener('input', POWERMODE);
 	  <div class="meta">
 	  <p class="time">2024-10-23 通过网页 
 	  	  	  	  </p>
-      <p class="navPost"><i class="iconfont icon-view"></i> 浏览(2636) <a href="/b6/979.html#comments"><i class="iconfont icon-com"></i> 评论(0)</a> 
+      <p class="navPost"><i class="iconfont icon-view"></i> 浏览(2639) <a href="/b6/979.html#comments"><i class="iconfont icon-com"></i> 评论(0)</a> 
 	 
 	</p></div></div> 
 	 
@@ -440,7 +527,7 @@ document.body.addEventListener('input', POWERMODE);
 	  <div class="meta">
 	  <p class="time">2024-10-22 通过网页 
 	  	  	  	  </p>
-      <p class="navPost"><i class="iconfont icon-view"></i> 浏览(2486) <a href="/b6/978.html#comments"><i class="iconfont icon-com"></i> 评论(0)</a> 
+      <p class="navPost"><i class="iconfont icon-view"></i> 浏览(2496) <a href="/b6/978.html#comments"><i class="iconfont icon-com"></i> 评论(0)</a> 
 	 
 	</p></div></div> 
 	 
@@ -453,7 +540,7 @@ document.body.addEventListener('input', POWERMODE);
 	  <div class="meta">
 	  <p class="time">2024-10-21 通过网页 
 	  	  	  	  </p>
-      <p class="navPost"><i class="iconfont icon-view"></i> 浏览(2571) <a href="/b7/977.html#comments"><i class="iconfont icon-com"></i> 评论(0)</a> 
+      <p class="navPost"><i class="iconfont icon-view"></i> 浏览(2576) <a href="/b7/977.html#comments"><i class="iconfont icon-com"></i> 评论(0)</a> 
 	 
 	</p></div></div> 
 	 
@@ -464,7 +551,7 @@ document.body.addEventListener('input', POWERMODE);
 	  <div class="meta">
 	  <p class="time">2024-10-21 通过网页 
 	  	  	  	  </p>
-      <p class="navPost"><i class="iconfont icon-view"></i> 浏览(2242) <a href="/b7/976.html#comments"><i class="iconfont icon-com"></i> 评论(0)</a> 
+      <p class="navPost"><i class="iconfont icon-view"></i> 浏览(2245) <a href="/b7/976.html#comments"><i class="iconfont icon-com"></i> 评论(0)</a> 
 	 
 	</p></div></div> 
 	 
@@ -475,22 +562,11 @@ document.body.addEventListener('input', POWERMODE);
 	  <div class="meta">
 	  <p class="time">2024-10-20 通过网页 
 	  	  	  	  </p>
-      <p class="navPost"><i class="iconfont icon-view"></i> 浏览(2375) <a href="/b7/975.html#comments"><i class="iconfont icon-com"></i> 评论(0)</a> 
-	 
-	</p></div></div> 
-	 
-      <div id="log-974" class="post_list">
-	        <div class="excerpt">
-	  	  <div class="textPost" data-url="/b6/974.html">【培训通知】雷州市公安局定于10月19日（星期六）上午8:30在雷州市体育馆开展校园最小应急单元安保人员演练培训。参加人员：各镇圩上的中小学校、幼儿园（不包含农村小学、农村幼儿园）分管安全工作领导，安保力量（最少3人，除值班人员外）。各参赛队伍保安员需着保安服装并携带“八件套”〔包括防暴头盔（1顶/人）、防护盾牌（1副）、防刺背心（1套/人）、防割手套（1副/人）、橡胶警棍（1支）、强光电筒（1支/人）、自卫喷雾剂（1支/人）、安全钢叉（1套）〕。请各镇中心小学负责通知镇圩上的小学和幼儿园参加。各参加人员提前15分钟报到。注：雷城街道、西湖街道、新城街道、白沙镇、附城镇辖区的校（园）于上周日已培训，无需再参加本次培训。联系人：公安局 何俊锋13590022206，教育局 吴妃耀 19124843050。【雷州市公安局 雷州市教育局 2024.10.18】</div>	  
-	  </div>	
-	  <div class="meta">
-	  <p class="time">2024-10-18 通过手机 
-	  	  	  	  </p>
-      <p class="navPost"><i class="iconfont icon-view"></i> 浏览(2604) <a href="/b6/974.html#comments"><i class="iconfont icon-com"></i> 评论(0)</a> 
+      <p class="navPost"><i class="iconfont icon-view"></i> 浏览(2389) <a href="/b7/975.html#comments"><i class="iconfont icon-com"></i> 评论(0)</a> 
 	 
 	</p></div></div> 
 	<div class="pagination">
-		<span class="info"> 共计：1172 条记录 每页:10条</span><a href='index-1.html'>首页</a><a href='index-26.html'>&lt;</a><a href='index-25.html'>25</a><a href='index-26.html'>26</a><span class="current">27</span><a href='index-28.html'>28</a><a href='index-29.html'>29</a><a href='index-28.html'>&gt;</a><a href='index-118.html'>尾页</a>	</div>
+		<span class="info"> 共计：1173 条记录 每页:10条</span><a href='index-1.html'>首页</a><a href='index-26.html'>&lt;</a><a href='index-25.html'>25</a><a href='index-26.html'>26</a><span class="current">27</span><a href='index-28.html'>28</a><a href='index-29.html'>29</a><a href='index-28.html'>&gt;</a><a href='index-118.html'>尾页</a>	</div>
     </div> 
 	<div id="sidebar"> 
      <div class="sidebar">
